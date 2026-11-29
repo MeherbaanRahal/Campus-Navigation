@@ -43,7 +43,7 @@ In the future, I would like to improve the application by adding estimated walki
 
 ## Project Screenshot
 
-![UIC Campus Navigation System](screenshot.png)
+![UIC Campus Navigation System](screenshot.jpeg)
 
 The application displaying the shortest walking route between two buildings on the UIC campus.
 
