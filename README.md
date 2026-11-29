@@ -51,6 +51,10 @@ The application displaying the shortest walking route between two buildings on t
 
 A walkthrough demonstrating the navigation system and its pathfinding functionality.
 
-[Watch the Video Demonstration](VIDEO_URL)
+[Youtube Video Demonstration](https://www.youtube.com/watch?v=Pm5Y7LCsgjI)
+
+[Back up Video Demonstration (Google Drive)](https://drive.google.com/file/d/1xX7w8a2Npd8ReJomZdL5Smv4Now9KI1p/view?usp=sharing)
+
+
 
 
